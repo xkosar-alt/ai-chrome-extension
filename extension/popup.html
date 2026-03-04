@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Helper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  
+  <!-- Hlavicka s nazvom a New Chat -->
+  <header class="chat-header">
+    <h3>AI Helper</h3>
+    <button id="newChatBtn" class="new-chat-btn"><h3>New Chat</h3></button>
+  </header>
+
+  <!-- Informacia o aktuálnom súbore (Docs / Sheets / Slides + názov) -->
+  <div id="fileInfo" class="file-info">
+    Nezistený súbor.
+  </div>
+
+  <!-- Kontajner pre vypis sprav -->
+  <div id="chatContainer" class="chat-container">
+    <div class="message system">Ako ti môžem dnes pomôcť?</div>
+  </div>
+
+  <!-- Vstupna cast v style Perplexity (minimal input) -->
+  <form id="chatForm" class="chat-input-area">
+    <div class="input-wrapper">
+      <textarea id="userInput" placeholder="Opýtaj sa niečo..." rows="1"></textarea>
+      <button type="submit" id="sendBtn" class="send-btn" disabled>
+        <!-- Ikonka sipky (SVG) -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </div>
+  </form>
+
+  <script src="popup.js"></script>
+</body>
+</html>

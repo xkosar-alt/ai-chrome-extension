@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "AI Workspace Helper",
+  "version": "1.0.0",
+  "description": "AI asistent pre Google Docs, Sheets a Slides",
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "permissions": [
+    "tabs",
+    "storage",
+    "activeTab",
+    "scripting",
+    "identity",
+    "sidePanel"
+  ],
+  "host_permissions": [
+    "http://localhost:3000/*",
+    "https://docs.googleapis.com/*",
+    "https://sheets.googleapis.com/*",
+    "https://slides.googleapis.com/*"
+  ],
+  "side_panel": {
+    "default_path": "popup.html"
+  },
+  "oauth2": {
+    "client_id": "510002945893-9tp1qj4r4ct6b97ldsgnnbhbdbrbstnt.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/documents",
+      "https://www.googleapis.com/auth/spreadsheets",
+      "https://www.googleapis.com/auth/presentations"
+    ]
+  }
+}
